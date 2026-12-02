@@ -654,6 +654,7 @@ const ICONS = {
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
   moon: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>',
   monitor: '<rect x="2.5" y="4" width="19" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
+  sparkle: '<path d="M11 3l1.9 5.6L18.5 10.5l-5.6 1.9L11 18l-1.9-5.6L3.5 10.5l5.6-1.9z"/><path d="M19 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/>',
   bell: '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/>',
   link: '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
   tag: '<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>',
@@ -950,7 +951,7 @@ const fontStack = (f) => (f && f.g ? `'${f.n}', ${SYS_FONT}` : SYS_FONT);
 /* ---------- Lưu trữ an toàn trên trình duyệt ---------- */
 const KEY = '1277foods.v1';
 const DEF = {
-  theme: 'system', font: 'system', fontScale: 0, sort: 'none',
+  theme: 'system', glass: false, font: 'system', fontScale: 0, sort: 'none',
   cart: [], recent: [], orders: [], drafts: [], checkout: null,
   vid: '', visitDone: false, lastCount: null, ordersTab: 'coming',
   lang: 'vi', cur: '', fx: null, co: 'VN', g: null, mt: 0, inst: 0, instHide: 0, pillHide: []
@@ -969,6 +970,7 @@ function loadState() {
         if (!['', 'VND', 'USD', 'JPY', 'KRW', 'CNY', 'THB'].includes(s.cur)) s.cur = '';
         /* Đã bỏ đăng nhập Google: dọn thông tin tài khoản cũ */
         delete s.user;
+        s.glass = s.glass === true;
         if (typeof s.co !== 'string' || !/^[A-Z]{2}$/.test(s.co)) s.co = 'VN';
         s.pillHide = Array.isArray(s.pillHide) ? s.pillHide.filter((x) => typeof x === 'string').slice(-30) : [];
         ['inst', 'instHide'].forEach((k) => { if (typeof s[k] !== 'number' || !isFinite(s[k]) || s[k] < 0) s[k] = 0; });
@@ -1184,7 +1186,9 @@ Object.assign(TR, {
 Object.assign(TR, {
   "Đơn hàng": ["Orders", "注文", "주문", "订单", "คำสั่งซื้อ"],
   "Chọn ngẫu nhiên": ["Random pick", "ランダムに選ぶ", "랜덤 선택", "随机挑选", "สุ่มเลือก"],
-  "Sáng / Tối / Hệ thống": ["Light / Dark / System", "ライト / ダーク / システム", "라이트 / 다크 / 시스템", "浅色 / 深色 / 跟随系统", "สว่าง / มืด / ตามระบบ"],
+  "Sáng / Tối / Hệ thống / Liquid Glass": ["Light / Dark / System / Liquid Glass", "ライト / ダーク / システム / Liquid Glass", "라이트 / 다크 / 시스템 / Liquid Glass", "浅色 / 深色 / 跟随系统 / Liquid Glass", "สว่าง / มืด / ตามระบบ / Liquid Glass"],
+  "Liquid Glass": ["Liquid Glass", "Liquid Glass", "Liquid Glass", "Liquid Glass", "Liquid Glass"],
+  "Kính mờ trong suốt, bóng và có chiều sâu": ["Frosted translucent glass with gloss and depth", "透明感のあるすりガラス調。光沢と奥行きのあるデザイン", "투명한 유리 질감에 광택과 깊이감을 더했어요", "通透的磨砂玻璃质感，更有光泽与层次", "กระจกฝ้าโปร่งแสง เงางาม มีมิติ"],
   "Ngôn ngữ": ["Language", "言語", "언어", "语言", "ภาษา"],
   "Tiền tệ": ["Currency", "通貨", "통화", "货币", "สกุลเงิน"],
   "Đổi phông chữ": ["Change font", "フォント変更", "글꼴 변경", "更换字体", "เปลี่ยนฟอนต์"],
@@ -2207,9 +2211,6 @@ function vHome() {
         <h1 class="hero-title">${BRAND} | ${t('Đặt Đồ Ăn Ảo – Chỉ Vui, Không Lo Gì Cả')}</h1>
         <p class="hero-desc">${t(HERO_DESC)}</p>
       </div>
-      <div class="visits" role="status" aria-label="${esc(t('Lượt truy cập'))}">
-        <div class="v-num" id="vNum">${S.lastCount == null ? '—' : numFmt(S.lastCount)}</div>
-      </div>
     </section>
 
     <section class="quick">
@@ -2233,6 +2234,12 @@ function vHome() {
     <section class="sec">
       <div class="sec-h"><h2>${t('Xem gần đây')}</h2><button class="more" data-go="#/recent">${t('Xem thêm')} ${ic('right')}</button></div>
       ${recentHtml}
+    </section>
+
+    <section class="visits-sec">
+      <div class="visits" role="status" aria-label="${esc(t('Lượt truy cập'))}">
+        <div class="v-num" id="vNum">${S.lastCount == null ? '—' : numFmt(S.lastCount)}</div>
+      </div>
     </section>
   </div>
   ${footer()}`;
@@ -2302,6 +2309,11 @@ function toolsHtml() {
       ${opt('theme', 'dark', t('Tối'), S.theme === 'dark', 'moon')}
       ${opt('theme', 'system', t('Hệ thống'), S.theme === 'system', 'monitor')}
     </div>
+    <button type="button" class="glass-row ${S.glass ? 'on' : ''}" data-act="glass" role="switch" aria-checked="${S.glass ? 'true' : 'false'}">
+      <span class="opt-ic">${ic('sparkle')}</span>
+      <span class="gl-t"><b>${t('Liquid Glass')}</b><small>${t('Kính mờ trong suốt, bóng và có chiều sâu')}</small></span>
+      <span class="gl-sw" aria-hidden="true"><i></i></span>
+    </button>
     <div class="lbl" style="margin-top:14px">${t('Thông báo')}</div>
     <div class="notif-row" id="notifRow">${notifHtml()}</div>`;
 
@@ -2331,7 +2343,7 @@ function toolsHtml() {
         <span class="acc-t">${t('Ngôn ngữ & tiền tệ')}<small>${esc(langInfo().n)} · ${esc(curSub())}</small></span>
         <span class="acc-chev r">${ic('right')}</span></span>
       </button>
-      ${acc('settings', 'gear', t('Giao diện & thông báo'), settings, { sub_t: t('Sáng / Tối / Hệ thống') })}
+      ${acc('settings', 'gear', t('Giao diện & thông báo'), settings, { sub_t: t('Sáng / Tối / Hệ thống / Liquid Glass') })}
       ${acc('font', 'type', t('Đổi phông chữ'), fonts, { sub_t: t('Phông chữ & cỡ chữ') })}
       ${acc('share', 'share', t('Chia sẻ'), share, { sub_t: t('Gửi trang & mã QR') })}
     </section>`;
@@ -3535,6 +3547,7 @@ const mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null
 function applyTheme() {
   const dark = S.theme === 'dark' || (S.theme === 'system' && mq && mq.matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  if (S.glass) document.documentElement.dataset.glass = 'on'; else delete document.documentElement.dataset.glass;
   const m = $('meta[name="theme-color"]'); if (m) m.setAttribute('content', dark ? '#140f0c' : '#e53935');
 }
 const fontLoaded = new Set();
@@ -4287,7 +4300,7 @@ document.addEventListener('submit', (e) => {
    {G}       → liên kết GitHub của người làm trang
    {P}       → liên kết tới trang Quyền riêng tư                                          */
 const DOC_DATE = new Date(2026, 10, 30);
-const DOC_GH = 'https://github.com/logue24';
+const DOC_GH = 'https://github.com/cooforge';
 const DOCS = {
   guide: {
     e: '📖',
@@ -4448,7 +4461,13 @@ const DOCS = {
             '{L:Cá nhân}には{L:Giao diện}（{L:Sáng}/{L:Tối}/{L:Hệ thống}）、{L:Đổi phông chữ}、{L:Đổi cỡ chữ}、QRコード付きの{L:Chia sẻ}があります。',
             '{L:Cá nhân}에는 {L:Giao diện}({L:Sáng}/{L:Tối}/{L:Hệ thống}), {L:Đổi phông chữ}, {L:Đổi cỡ chữ}, QR 코드가 있는 {L:Chia sẻ}가 있어요.',
             '{L:Cá nhân}中有{L:Giao diện}（{L:Sáng}/{L:Tối}/{L:Hệ thống}）、{L:Đổi phông chữ}、{L:Đổi cỡ chữ}以及带二维码的{L:Chia sẻ}。',
-            'ใน{L:Cá nhân}มี{L:Giao diện} ({L:Sáng}/{L:Tối}/{L:Hệ thống}) {L:Đổi phông chữ} {L:Đổi cỡ chữ} และ{L:Chia sẻ}พร้อมคิวอาร์โค้ด']
+            'ใน{L:Cá nhân}มี{L:Giao diện} ({L:Sáng}/{L:Tối}/{L:Hệ thống}) {L:Đổi phông chữ} {L:Đổi cỡ chữ} และ{L:Chia sẻ}พร้อมคิวอาร์โค้ด'],
+          ['Bật {L:Liquid Glass} ngay dưới {L:Giao diện} để đổi sang kiểu kính mờ trong suốt; dùng được cả với {L:Sáng} và {L:Tối}, tắt đi là về giao diện thường.',
+            'Switch on {L:Liquid Glass} right below {L:Giao diện} for a frosted, translucent glass look. It works with both {L:Sáng} and {L:Tối}; switch it off to return to the normal look.',
+            '{L:Giao diện}のすぐ下にある{L:Liquid Glass}をオンにすると、透明感のあるすりガラス調になります。{L:Sáng}でも{L:Tối}でも使え、オフにすると通常の表示に戻ります。',
+            '{L:Giao diện} 바로 아래의 {L:Liquid Glass}를 켜면 투명한 유리 느낌의 화면으로 바뀌어요. {L:Sáng}, {L:Tối} 모두 사용할 수 있고, 끄면 원래 화면으로 돌아와요.',
+            '在{L:Giao diện}下方开启{L:Liquid Glass}，即可切换为通透的磨砂玻璃风格；{L:Sáng}和{L:Tối}都适用，关闭后恢复普通外观。',
+            'เปิด{L:Liquid Glass}ใต้{L:Giao diện}เพื่อเปลี่ยนเป็นสไตล์กระจกฝ้าโปร่งแสง ใช้ได้ทั้ง{L:Sáng}และ{L:Tối} ปิดเมื่อไรก็กลับเป็นหน้าตาปกติ']
         ] },
       { e: '📲', app: true, h: ['Cài đặt ứng dụng', 'Install the app', 'アプリをインストール', '앱 설치', '安装应用', 'ติดตั้งแอป'],
         li: [
@@ -5002,7 +5021,7 @@ const chromeIntent = () => 'intent://' + appBase().replace(/^https?:\/\//, '') +
 function docText(s) {
   return String(s)
     .replace(/\{L:([^}]+)\}/g, (_, k) => `<b>${esc(t(k))}</b>`)
-    .replace('{G}', `<a href="${DOC_GH}" target="_blank" rel="noopener">github.com/logue24</a>`)
+    .replace('{G}', `<a href="${DOC_GH}" target="_blank" rel="noopener">github.com/cooforge</a>`)
     .replace('{P}', `<a href="#/privacy" data-go="#/privacy">${esc(nx(DOCS.privacy.h))}</a>`);
 }
 const instIcon = (n = 48) => `<img class="inst-ic" src="icon-192.png" alt="" width="${n}" height="${n}" decoding="async">`;
@@ -5347,6 +5366,10 @@ const ACT = {
     if (open && v === 'font') FONTS.forEach(loadFont);
   },
   theme: (v) => { S.theme = v; save(); applyTheme(); setOn('theme', v); },
+  glass: () => {
+    S.glass = !S.glass; save(); applyTheme();
+    $$('[data-act="glass"]').forEach((b) => { b.classList.toggle('on', S.glass); b.setAttribute('aria-checked', S.glass ? 'true' : 'false'); });
+  },
   font: (v) => { S.font = v; save(); applyFont(); setOn('font', v); },
   lang: (v) => {
     if (!LANGS.some((l) => l.k === v) || v === L()) return;
