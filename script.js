@@ -636,7 +636,6 @@ const ICONS = {
   plus: '<path d="M12 5v14M5 12h14"/>',
   minus: '<path d="M5 12h14"/>',
   trash: '<path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/>',
-  dice: '<rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.4" fill="currentColor"/><circle cx="16" cy="16" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="16" cy="8" r="1.4" fill="currentColor"/><circle cx="8" cy="16" r="1.4" fill="currentColor"/>',
   eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   pin: '<path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/>',
@@ -1055,7 +1054,7 @@ function save() {
 }
 
 /* Trạng thái tạm (không cần lưu) */
-const UI = { q: '', open: new Set(), sel: null, soft: false, trackStage: -1, rndId: null, spinning: false };
+const UI = { q: '', open: new Set(), sel: null, soft: false, trackStage: -1 };
 
 /* ---------- Giỏ hàng ---------- */
 const lineKey = (id, gv, ak) => `${id}|${[...gv].sort((a, b) => a - b).join(',')}|${[...ak].sort((a, b) => a - b).join(',')}`;
@@ -1245,7 +1244,6 @@ Object.assign(TR, {
 /* ---------- Từ điển (2/4) ---------- */
 Object.assign(TR, {
   "Đơn hàng": ["Orders", "注文", "주문", "订单", "คำสั่งซื้อ"],
-  "Chọn ngẫu nhiên": ["Random pick", "ランダムに選ぶ", "랜덤 선택", "随机挑选", "สุ่มเลือก"],
   "Sáng / Tối / Hệ thống / Liquid Glass": ["Light / Dark / System / Liquid Glass", "ライト / ダーク / システム / Liquid Glass", "라이트 / 다크 / 시스템 / Liquid Glass", "浅色 / 深色 / 跟随系统 / Liquid Glass", "สว่าง / มืด / ตามระบบ / Liquid Glass"],
   "Liquid Glass": ["Liquid Glass", "Liquid Glass", "Liquid Glass", "Liquid Glass", "Liquid Glass"],
   "Kính mờ trong suốt, bóng và có chiều sâu": ["Frosted translucent glass with gloss and depth", "透明感のあるすりガラス調。光沢と奥行きのあるデザイン", "투명한 유리 질감에 광택과 깊이감을 더했어요", "通透的磨砂玻璃质感，更有光泽与层次", "กระจกฝ้าโปร่งแสง เงางาม มีมิติ"],
@@ -1367,10 +1365,6 @@ Object.assign(TR, {
   "Mã đơn #{c}": ["Order #{c}", "注文番号 #{c}", "주문 번호 #{c}", "订单号 #{c}", "รหัสคำสั่งซื้อ #{c}"],
   "Đóng": ["Close", "閉じる", "닫기", "关闭", "ปิด"],
   "Đã hiểu": ["Got it", "わかりました", "알겠어요", "知道了", "เข้าใจแล้ว"],
-  "Thoát": ["Close", "閉じる", "닫기", "退出", "ออก"],
-  "Hôm nay ăn gì?": ["What to eat today?", "今日は何を食べる？", "오늘 뭐 먹지?", "今天吃什么？", "วันนี้กินอะไรดี?"],
-  "Chọn lại": ["Pick again", "もう一度", "다시 고르기", "重新挑选", "สุ่มใหม่"],
-  "Xem món": ["View dish", "料理を見る", "메뉴 보기", "查看菜品", "ดูเมนู"],
   "Quét mã bằng camera để mở trang": ["Scan with your camera to open the page", "カメラでスキャンしてページを開く", "카메라로 스캔해서 페이지 열기", "用相机扫码打开页面", "สแกนด้วยกล้องเพื่อเปิดหน้าเว็บ"],
   "Không tạo được mã QR": ["Couldn't create the QR code", "QRコードを作成できませんでした", "QR 코드를 만들 수 없어요", "无法生成二维码", "สร้างคิวอาร์โค้ดไม่ได้"],
   "Đặt Đồ Ăn Ảo": ["Virtual Food Ordering", "バーチャル料理注文", "가상 음식 주문", "虚拟点餐", "สั่งอาหารเสมือน"],
@@ -2313,11 +2307,6 @@ function vHome() {
           <div class="v-num" id="vNum">${S.lastCount == null ? '—' : numFmt(S.lastCount)}</div>
         </div>
       </div>
-    </section>
-
-    <section class="quick">
-      <button class="qt stg" style="--d:40ms" data-go="#/orders"><span class="qt-e">🧾</span><span>${t('Đơn hàng')}</span><span class="badge ${act ? '' : 'hide'}" data-actn>${act}</span></button>
-      <button class="qt qt-rand stg" style="--d:80ms" data-act="random"><span class="qt-e">${ic('dice')}</span><span>${t('Chọn ngẫu nhiên')}</span></button>
     </section>
 
     <div id="instSlot">${instBannerHtml()}</div>
@@ -3324,53 +3313,6 @@ function alertBox(title, sub, btns) {
     <div class="alert-ic">${ic('alert')}</div>
     <div class="alert-t">${title}</div>${sub ? `<div class="alert-s">${sub}</div>` : '<div style="height:12px"></div>'}
     <div class="alert-acts">${btns || `<button class="btn btn-red" data-act="close-modal">${t('Đã hiểu')}</button>`}</div>`);
-}
-
-/* ---------- Chọn món ngẫu nhiên ---------- */
-function rndCardHtml(d) {
-  return `${ph(d)}<div class="rnd-b"><div class="rnd-n">${esc(dName(d))}</div>
-    <div class="stars-row">${ic('star', 'fill')} <b>${fmtRating(d.rating)}</b> ${stars(d.rating)}</div>
-    <div class="price" style="font-size:1.35rem">${fmt(d.price)}</div></div>`;
-}
-function openRandom() {
-  modal(`<button class="m-x" data-act="close-modal" aria-label="${esc(t('Thoát'))}">${ic('x')}</button>
-    <div class="rnd-title">${ic('dice')} ${t('Hôm nay ăn gì?')}</div>
-    <div class="rnd-card" id="rndCard"></div>
-    <div class="rnd-acts">
-      <button class="btn btn-ghost" data-act="random-again" id="rndAgain">${ic('refresh')} ${t('Chọn lại')}</button>
-      <button class="btn btn-red" data-act="random-view" id="rndView">${t('Xem món')}</button>
-    </div>`);
-  spin();
-}
-function spin() {
-  const box = $('#rndCard');
-  if (!box || UI.spinning) return;
-  UI.spinning = true;
-  ['#rndAgain', '#rndView'].forEach((s) => { const b = $(s); if (b) b.disabled = true; });
-  box.className = 'rnd-card spinning';
-  const final = MENU[Math.floor(Math.random() * MENU.length)];
-  let delay = 60, last = -1, total = 0;
-  const step = () => {
-    if (!box.isConnected) { UI.spinning = false; return; }
-    let i; do { i = Math.floor(Math.random() * MENU.length); } while (i === last && MENU.length > 1);
-    last = i;
-    total += delay;
-    if (total > 1500) {
-      UI.rndId = final.id;
-      box.innerHTML = rndCardHtml(final);
-      box.className = 'rnd-card';
-      void box.offsetWidth;
-      box.className = 'rnd-card landed';
-      UI.spinning = false;
-      ['#rndAgain', '#rndView'].forEach((s) => { const b = $(s); if (b) b.disabled = false; });
-      if (navigator.vibrate) try { navigator.vibrate(40); } catch (e) { /* bỏ qua */ }
-      return;
-    }
-    box.innerHTML = rndCardHtml(MENU[i]);
-    delay = Math.min(260, delay * 1.18);
-    setTimeout(step, delay);
-  };
-  step();
 }
 
 /* ---------- Mã QR toàn màn hình (giữ màn hình sáng) ---------- */
@@ -4408,13 +4350,7 @@ const DOCS = {
             '一覧の上の{L:Giá: Cao đến Thấp}または{L:Giá: Thấp đến Cao}をタップすると並べ替えられます。もう一度タップすると解除されます。',
             '목록 위의 {L:Giá: Cao đến Thấp} 또는 {L:Giá: Thấp đến Cao}를 누르면 정렬돼요. 한 번 더 누르면 정렬이 해제돼요.',
             '点按列表上方的{L:Giá: Cao đến Thấp}或{L:Giá: Thấp đến Cao}即可排序，再点一次可取消排序。',
-            'แตะ{L:Giá: Cao đến Thấp}หรือ{L:Giá: Thấp đến Cao}เหนือรายการเพื่อเรียงลำดับ แตะอีกครั้งเพื่อยกเลิก'],
-          ['Chưa biết ăn gì? Bấm {L:Chọn ngẫu nhiên} để trang chọn giúp một món.',
-            'Can\'t decide? Tap {L:Chọn ngẫu nhiên} and the app will pick a dish for you.',
-            '迷ったら{L:Chọn ngẫu nhiên}をタップすると、料理をひとつ選んでくれます。',
-            '뭘 먹을지 모르겠다면 {L:Chọn ngẫu nhiên}을 눌러 보세요. 메뉴를 하나 골라 줘요.',
-            '不知道吃什么？点按{L:Chọn ngẫu nhiên}，帮你挑一道菜。',
-            'คิดไม่ออก? แตะ{L:Chọn ngẫu nhiên} แล้วระบบจะเลือกเมนูให้']
+            'แตะ{L:Giá: Cao đến Thấp}หรือ{L:Giá: Thấp đến Cao}เหนือรายการเพื่อเรียงลำดับ แตะอีกครั้งเพื่อยกเลิก']
         ] },
       { e: '🛒', h: ['Chọn món và giỏ hàng', 'Choosing dishes and the cart', '料理の選択とカート', '메뉴 선택과 장바구니', '选菜与购物车', 'เลือกอาหารและตะกร้า'],
         li: [
@@ -5449,9 +5385,6 @@ const ACT = {
   },
   share: () => sharePage(),
   qrfull: () => openQrFull(),
-  random: () => openRandom(),
-  'random-again': () => spin(),
-  'random-view': () => { const id = UI.rndId; closeModal(); if (id) go('#/dish/' + id); },
   quickadd: (v, el) => {
     addToCart(Number(v), [], [], 1);
     flyToCart(el.closest('.card') ? el.closest('.card').querySelector('.card-img') : el);
