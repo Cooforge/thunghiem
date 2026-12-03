@@ -2209,6 +2209,10 @@ function vHome() {
       ${floaties}
       <div class="hero-txt">
         <h1 class="hero-title">${BRAND} | ${t('Đặt Đồ Ăn Ảo – Chỉ Vui, Không Lo Gì Cả')}</h1>
+        <div class="visits" role="status" aria-label="${esc(t('Lượt truy cập'))}">
+          <span class="v-eye" aria-hidden="true">${ic('eye')}</span>
+          <div class="v-num" id="vNum">${S.lastCount == null ? '—' : numFmt(S.lastCount)}</div>
+        </div>
         <p class="hero-desc">${t(HERO_DESC)}</p>
       </div>
     </section>
@@ -2234,12 +2238,6 @@ function vHome() {
     <section class="sec">
       <div class="sec-h"><h2>${t('Xem gần đây')}</h2><button class="more" data-go="#/recent">${t('Xem thêm')} ${ic('right')}</button></div>
       ${recentHtml}
-    </section>
-
-    <section class="visits-sec">
-      <div class="visits" role="status" aria-label="${esc(t('Lượt truy cập'))}">
-        <div class="v-num" id="vNum">${S.lastCount == null ? '—' : numFmt(S.lastCount)}</div>
-      </div>
     </section>
   </div>
   ${footer()}`;
