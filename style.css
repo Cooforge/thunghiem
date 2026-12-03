@@ -60,7 +60,9 @@ body {
   -webkit-tap-highlight-color: transparent;
   transition: background-color .35s var(--ease), color .35s var(--ease);
 }
-img { max-width: 100%; display: block; }
+/* Hình ảnh: không nhấn giữ / kéo thả / chọn để tải về */
+img { max-width: 100%; display: block; pointer-events: none; -webkit-user-drag: none; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+.ph, .card-img, .g-main, .thumb, .fly { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; border: 0; background: none; padding: 0; }
 h1, h2, h3, p { margin: 0; }

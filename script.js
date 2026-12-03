@@ -2027,7 +2027,7 @@ const QR = (() => {
 const HERO_DESC = 'Trang web giả lập đặt đồ ăn trực tuyến, nơi bạn tự do xem món, chọn món và tạo đơn hàng theo ý thích. <strong>Hoàn toàn không có giao hàng thật, không có trả tiền thật, không phát sinh chi phí hay nghĩa vụ nào.</strong> Được xây dựng riêng để <strong>thỏa mãn nhu cầu tinh thần:</strong> giải tỏa cơn thèm, thỏa thích xem món ngon, tưởng tượng thưởng thức hay đơn giản chỉ có vài phút trải nghiệm vui vẻ, thoải mái và hoàn toàn không có gánh nặng nào.';
 function img(d, extra = '') {
   const lazy = extra.includes('loading=') ? '' : 'loading="lazy"';
-  return `<img src="${esc(d.img)}" alt="${esc(dName(d))}" ${lazy} decoding="async" referrerpolicy="no-referrer" ${extra} onload="this.parentNode.classList.add('ok')" onerror="this.classList.add('err');this.parentNode.classList.add('ok')">`;
+  return `<img src="${esc(d.img)}" alt="${esc(dName(d))}" ${lazy} decoding="async" draggable="false" referrerpolicy="no-referrer" ${extra} onload="this.parentNode.classList.add('ok')" onerror="this.classList.add('err');this.parentNode.classList.add('ok')">`;
 }
 const ph = (d, cls = '', attrs = '') => `<div class="ph ${cls}" data-e="${d.emoji}" ${attrs}>${img(d)}</div>`;
 function stars(r) {
@@ -3596,7 +3596,7 @@ function flyToCart(fromEl) {
   const f = document.createElement('div');
   f.className = 'fly';
   const im = fromEl.querySelector('img');
-  if (im && im.complete && im.naturalWidth) f.innerHTML = `<img src="${esc(im.src)}" alt="">`; else f.textContent = '🍜';
+  if (im && im.complete && im.naturalWidth) f.innerHTML = `<img src="${esc(im.src)}" alt="" draggable="false">`; else f.textContent = '🍜';
   const s = 64;
   Object.assign(f.style, { left: a.left + a.width / 2 - s / 2 + 'px', top: a.top + a.height / 2 - s / 2 + 'px', width: s + 'px', height: s + 'px' });
   document.body.appendChild(f);
@@ -5022,7 +5022,7 @@ function docText(s) {
     .replace('{G}', `<a href="${DOC_GH}" target="_blank" rel="noopener">github.com/cooforge</a>`)
     .replace('{P}', `<a href="#/privacy" data-go="#/privacy">${esc(nx(DOCS.privacy.h))}</a>`);
 }
-const instIcon = (n = 48) => `<img class="inst-ic" src="icon-192.png" alt="" width="${n}" height="${n}" decoding="async">`;
+const instIcon = (n = 48) => `<img class="inst-ic" src="icon-192.png" alt="" width="${n}" height="${n}" decoding="async" draggable="false">`;
 function instPanelIn(st) {
   const help = `<button class="inst-lk" data-act="inst-help">${t('Hướng dẫn cài đặt')} ${ic('right')}</button>`;
   if (st === 'app') return `${instIcon()}<div class="inst-tx"><b>${t('Đang dùng ứng dụng đã cài')}</b><span>${t('Ứng dụng FoodsGiaoNhanh')}</span></div><span class="inst-ok">${ic('checkc')}</span>`;
@@ -5483,6 +5483,10 @@ ACT['doc-jump'] = (v) => docJump(v);
 ACT['doc-top'] = () => window.scrollTo({ top: 0, behavior: mqIs('(prefers-reduced-motion: reduce)') ? 'auto' : 'smooth' });
 ACT.copylink = async () => { const ok = await copyText(pageUrl()); toast(ok ? t('Đã sao chép link trang') : t('Không sao chép được'), !ok); };
 
+/* Không cho nhấn giữ / chuột phải / kéo thả để lưu hình ảnh (ảnh món ăn, biểu tượng) */
+const IMG_GUARD = 'img, .ph, .card-img, .g-main, .thumb, .fly, .inst-ic';
+document.addEventListener('contextmenu', (e) => { const el = e.target; if (el && el.closest && el.closest(IMG_GUARD)) e.preventDefault(); });
+document.addEventListener('dragstart', (e) => { const el = e.target; if (el && el.closest && el.closest(IMG_GUARD)) e.preventDefault(); });
 document.addEventListener('click', (e) => {
   const el = e.target.closest('[data-act],[data-go]');
   if (!el || el.disabled) return;
