@@ -2322,6 +2322,13 @@ function vHome() {
 
     <div id="instSlot">${instBannerHtml()}</div>
 
+    ${gSumHtml(false)}
+
+    <section class="sec">
+      <div class="sec-h"><h2>${t('Xem gần đây')}</h2><button class="more" data-go="#/recent">${t('Xem thêm')} ${ic('right')}</button></div>
+      ${recentHtml}
+    </section>
+
     <section class="sec co-sec" id="countries">
       <div class="sec-h"><h2>${t('Chọn quốc gia')}</h2><span class="muted co-hint">${t('Vuốt ngang để xem thêm')} ${ic('right')}</span></div>
       ${coStripHtml()}
@@ -2331,12 +2338,6 @@ function vHome() {
       <div id="menuBody">${menuBodyHtml()}</div>
     </section>
 
-    ${gSumHtml(false)}
-
-    <section class="sec">
-      <div class="sec-h"><h2>${t('Xem gần đây')}</h2><button class="more" data-go="#/recent">${t('Xem thêm')} ${ic('right')}</button></div>
-      ${recentHtml}
-    </section>
   </div>
   ${footer()}`;
 }
