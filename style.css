@@ -146,7 +146,7 @@ b, strong { font-weight: 700; }
 .hero-desc strong { font-weight: 800; background: rgba(255, 255, 255, .16); padding: 0 4px; border-radius: 6px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .floaty { position: absolute; z-index: -1; font-size: clamp(1.6rem, 3vw, 2.6rem); opacity: .22; animation: floaty 7s ease-in-out infinite; pointer-events: none; user-select: none; }
 
-.visits { position: relative; display: inline-flex; align-items: center; gap: 10px; margin-top: 14px; padding: 0; background: none; border: 0; box-shadow: none; text-align: left; color: #fff; }
+.visits { position: relative; display: flex; width: fit-content; align-items: center; gap: 10px; margin-top: 18px; margin-right: auto; padding: 0; background: none; border: 0; box-shadow: none; text-align: left; color: #fff; }
 .v-num { font-size: clamp(2rem, 6.5vw, 2.6rem); font-weight: 800; line-height: 1.1; margin: 0; font-variant-numeric: tabular-nums; letter-spacing: -.02em; color: #fff; text-shadow: 0 2px 16px rgba(0, 0, 0, .22); }
 .v-eye { flex: none; display: grid; place-items: center; color: #fff; filter: drop-shadow(0 2px 12px rgba(0, 0, 0, .22)); }
 .v-eye .ic { width: clamp(1.7rem, 5.6vw, 2.2rem); height: clamp(1.7rem, 5.6vw, 2.2rem); stroke-width: 2.2; }
@@ -889,11 +889,6 @@ body[data-route="account"] .tools { margin-top: 0; }
 @keyframes celIn { 0% { transform: scale(0) rotate(-25deg); opacity: 0; } 70% { transform: scale(1.15) rotate(6deg); opacity: 1; } 100% { transform: none; opacity: 1; } }
 @keyframes celOut { 0% { transform: none; opacity: .9; } 100% { transform: translateX(-6px) scale(.8); opacity: .45; } }
 
-.danger { margin-top: 18px; padding: 16px; border-radius: var(--r); background: var(--surface); border: 1.5px solid rgba(229, 57, 53, .3); }
-.danger .gx-h { margin-bottom: 6px; }
-.danger p { font-size: .86rem; margin-bottom: 12px; }
-.danger-b { color: var(--red); border: 1.5px solid rgba(229, 57, 53, .45); }
-.danger-b svg { width: 18px; height: 18px; }
 
 @media (max-width: 420px) {
   .gx-hero { gap: 14px; padding: 14px; }

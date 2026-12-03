@@ -911,7 +911,67 @@ const MENU = [
     img: 'https://i.postimg.cc/fLwxWdbS/515c7477ddfbea3af9d32f8fcd206aaa.jpg',
     desc: 'Cơm cuộn rong biển Hàn Quốc với trứng, cà rốt, dưa chuột, củ cải vàng và chả cá, cắt khoanh vừa ăn.',
     giavi: [['Dầu mè', 5000], ['Muối', 2000], ['Mè rang', 3000], ['Sốt mayonnaise', 5000]],
-    ankem: [['Kimchi', 15000], ['Củ cải vàng muối Danmuji', 10000], ['Chả cá Eomuk', 20000], ['Canh chả cá', 20000]] }
+    ankem: [['Kimchi', 15000], ['Củ cải vàng muối Danmuji', 10000], ['Chả cá Eomuk', 20000], ['Canh chả cá', 20000]] },
+  { id: 49, name: 'Jajangmyeon', cat: 'bun', co: 'KR', emoji: '🍜', rating: 4.8, price: 120000,
+    img: 'https://i.postimg.cc/43DYTNgD/18985179d6f73abd10daea5768945bab.jpg',
+    desc: 'Mì trộn sốt đậu đen Chunjang với thịt heo, hành tây và bí ngòi, vị bùi ngọt mặn đặc trưng.',
+    giavi: [['Sốt đậu đen Chunjang', 10000], ['Dầu mè', 5000], ['Đường', 3000], ['Giấm', 3000]],
+    ankem: [['Củ cải vàng muối', 10000], ['Kimchi', 15000], ['Mandu', 30000]] },
+  { id: 50, name: 'Sundubu Jjigae', cat: 'mon', co: 'KR', emoji: '🍲', rating: 4.9, price: 140000,
+    img: 'https://i.postimg.cc/63zxfYMJ/72d54dbf119d32931e360b5703b8d477.jpg',
+    desc: 'Canh đậu phụ non mềm mịn nấu cay nóng hổi, đập thêm trứng khi sôi, ăn cùng cơm trắng.',
+    giavi: [['Ớt bột Gochugaru', 5000], ['Tương ớt Gochujang', 8000], ['Tỏi băm', 3000], ['Dầu mè', 5000], ['Nước tương', 5000]],
+    ankem: [['Cơm trắng', 15000], ['Kimchi', 15000], ['Trứng', 10000], ['Rong biển', 10000]] },
+  { id: 51, name: 'Samgyetang', cat: 'mon', co: 'KR', emoji: '🥣', rating: 4.9, price: 280000,
+    img: 'https://i.postimg.cc/W3qfh8xG/3edc12a6c661eb62e875ef255b162a26.jpg',
+    desc: 'Gà con hầm nhân sâm, táo đỏ và gạo nếp trong nồi canh thanh ngọt, bổ dưỡng.',
+    giavi: [['Muối', 3000], ['Tiêu đen', 3000], ['Tỏi', 3000], ['Muối mè', 5000]],
+    ankem: [['Kimchi', 15000], ['Củ cải muối', 12000], ['Nhân sâm', 25000], ['Cơm trắng', 15000]] },
+  { id: 52, name: 'Naengmyeon', cat: 'bun', co: 'KR', emoji: '🍜', rating: 4.7, price: 130000,
+    img: 'https://i.postimg.cc/ZKs3MmWP/d7546a7049131d449ce7e23a55f5b379.jpg',
+    desc: 'Mì lạnh Hàn Quốc ăn với nước dùng băng giá chua nhẹ, lê, dưa chuột và trứng luộc, rất đã vào ngày nóng.',
+    giavi: [['Giấm', 3000], ['Mù tạt Hàn Quốc', 5000], ['Nước tương', 5000], ['Ớt bột', 5000]],
+    ankem: [['Trứng luộc', 10000], ['Lê Hàn Quốc', 15000], ['Dưa chuột', 8000], ['Kimchi củ cải', 15000]] },
+  { id: 53, name: 'Mandu', cat: 'banh', co: 'KR', emoji: '🥟', rating: 4.8, price: 90000,
+    img: 'https://i.postimg.cc/7hdHSKL5/0cff58c02cd915b06e65a71fe31769f0.jpg',
+    desc: 'Sủi cảo Hàn Quốc nhân thịt và rau, hấp hoặc chiên vàng, chấm nước tương giấm.',
+    giavi: [['Nước tương', 5000], ['Giấm', 3000], ['Dầu mè', 5000], ['Ớt bột', 3000]],
+    ankem: [['Kimchi', 15000], ['Canh rong biển', 20000], ['Củ cải muối', 10000]] },
+  { id: 54, name: 'Galbi', cat: 'mon', co: 'KR', emoji: '🍖', rating: 4.9, price: 320000,
+    img: 'https://i.postimg.cc/mrgrfzKG/b305acceca9651d057a7bd21f1c14b79.jpg',
+    desc: 'Sườn ướp ngọt thấm vị, nướng thơm lừng, ăn kèm xà lách, tỏi nướng và Ssamjang.',
+    giavi: [['Nước tương', 8000], ['Mật ong', 5000], ['Dầu mè', 5000], ['Tỏi', 3000], ['Tiêu đen', 3000]],
+    ankem: [['Xà lách', 15000], ['Kimchi', 15000], ['Tỏi nướng', 10000], ['Cơm trắng', 15000], ['Ssamjang', 8000]] },
+  { id: 55, name: 'Gyeran-jjim', cat: 'mon', co: 'KR', emoji: '🥚', rating: 4.7, price: 65000,
+    img: 'https://i.postimg.cc/sxy8qS01/9cb898e6900b7379991b38d1ba33dc1b.jpg',
+    desc: 'Trứng hấp mềm mịn kiểu Hàn, phồng xốp trong nồi đất, thơm hành lá và dầu mè.',
+    giavi: [['Muối', 2000], ['Nước mắm cá cơm', 3000], ['Tiêu', 2000], ['Dầu mè', 5000], ['Hành lá', 3000]],
+    ankem: [['Cơm trắng', 15000], ['Kimchi', 15000], ['Rong biển', 10000]] },
+  { id: 56, name: 'Budae Jjigae', cat: 'mon', co: 'KR', emoji: '🍲', rating: 4.8, price: 180000,
+    img: 'https://i.postimg.cc/DzrPDDVH/0af4815af3ee349d385d19e8efbcefe3.jpg',
+    desc: 'Lẩu quân đội Hàn Quốc cay nồng với xúc xích, mì ramen, phô mai, đậu phụ và kim chi.',
+    giavi: [['Tương ớt Gochujang', 8000], ['Ớt bột Gochugaru', 5000], ['Tỏi', 3000], ['Nước tương', 5000]],
+    ankem: [['Mì Ramen', 20000], ['Phô mai', 20000], ['Đậu phụ', 15000], ['Kimchi', 15000], ['Cơm trắng', 15000]] },
+  { id: 57, name: 'Hotteok', cat: 'banh', co: 'KR', emoji: '🥞', rating: 4.7, price: 45000,
+    img: 'https://i.postimg.cc/CKczzHbY/9a75703b2946b8c21dd636d36b5063da.jpg',
+    desc: 'Bánh rán Hàn Quốc nhân đường nâu, quế và đậu phộng, vỏ giòn nhân chảy nóng hổi.',
+    giavi: [['Đường nâu', 5000], ['Bột quế', 3000], ['Mật ong', 5000], ['Đậu phộng rang', 5000]],
+    ankem: [['Kem vani', 20000], ['Sữa tươi', 15000], ['Trà xanh', 20000]] },
+  { id: 58, name: 'Ganjang Gejang', cat: 'mon', co: 'KR', emoji: '🦀', rating: 4.8, price: 350000,
+    img: 'https://i.postimg.cc/zDsFkWcR/34257084e4148418b628668c85f84e07.jpg',
+    desc: 'Cua tươi ngâm nước tương Hàn Quốc, thịt cua ngọt mềm, ăn với cơm trắng nóng.',
+    giavi: [['Nước tương', 10000], ['Tỏi', 3000], ['Ớt xanh', 5000], ['Gừng', 3000], ['Mè rang', 3000]],
+    ankem: [['Cơm trắng', 15000], ['Rong biển', 10000], ['Kimchi', 15000], ['Trứng cá', 25000]] },
+  { id: 59, name: 'Doenjang Jjigae', cat: 'mon', co: 'KR', emoji: '🥘', rating: 4.8, price: 125000,
+    img: 'https://i.postimg.cc/HnwczJrV/dd062a1b9a5ee2a1923e820e4e69db9f.jpg',
+    desc: 'Canh tương đậu nành Doenjang đậm đà với đậu phụ, rau củ và ớt xanh, ấm bụng.',
+    giavi: [['Tương đậu nành Doenjang', 8000], ['Tỏi', 3000], ['Ớt xanh', 5000], ['Bột ớt', 5000]],
+    ankem: [['Cơm trắng', 15000], ['Kimchi', 15000], ['Đậu phụ', 15000], ['Trứng cuộn', 25000]] },
+  { id: 60, name: 'Pajeon', cat: 'banh', co: 'KR', emoji: '🥬', rating: 4.7, price: 110000,
+    img: 'https://i.postimg.cc/GhMhCJn0/c1ebbcc2cbb9d060bdbbf7631ea25b4a.jpg',
+    desc: 'Bánh xèo hành lá Hàn Quốc chiên giòn viền, thơm béo, chấm nước tương giấm.',
+    giavi: [['Nước tương', 5000], ['Giấm', 3000], ['Dầu mè', 5000], ['Ớt bột', 3000]],
+    ankem: [['Kimchi', 15000], ['Salad rau', 15000], ['Canh rong biển', 20000]] }
 ];
 /* Mỗi món thuộc một quốc gia (mã như bộ sưu tập quốc kỳ: VN, JP, KR…). Món chưa ghi → Việt Nam.
    Thêm món nước khác: ghi co: 'JP' … → nước đó tự hiện món, đặt món sẽ mở khóa quốc kỳ nước đó. */
@@ -1453,7 +1513,31 @@ Object.assign(DISH_TR, {
   47: { n: ["Japchae", "チャプチェ", "잡채", "韩式杂菜粉丝", "ชับเช"],
        d: ["Chewy sweet potato noodles stir-fried with vegetables and beef in soy sauce and sesame oil.", "春雨風のさつまいも麺を、野菜と牛肉と一緒に醤油とごま油で炒めました。", "쫄깃한 당면을 채소, 소고기와 함께 간장과 참기름으로 볶아 고소하고 달콤해요.", "弹滑的红薯粉丝与蔬菜、牛肉一起用酱油和香油翻炒，香甜有嚼劲。", "วุ้นเส้นมันเทศเหนียวนุ่มผัดกับผักและเนื้อวัวในซีอิ๊วและน้ำมันงา"] },
   48: { n: ["Kimbap", "キンパ", "김밥", "紫菜包饭", "คิมบับ"],
-       d: ["Korean seaweed rice rolls filled with egg, carrot, cucumber, pickled radish and fish cake, sliced into bites.", "卵、にんじん、きゅうり、たくあん、練り物を巻いた韓国風のり巻きを、食べやすく切りました。", "계란, 당근, 오이, 단무지, 어묵을 넣어 돌돌 말아 한입 크기로 썬 김밥이에요.", "紫菜卷着鸡蛋、胡萝卜、黄瓜、黄萝卜和鱼饼，切成一口大小。", "ข้าวห่อสาหร่ายสไตล์เกาหลี ไส้ไข่ แครอท แตงกวา หัวไชเท้าเหลือง และลูกชิ้นปลา หั่นพอดีคำ"] }
+       d: ["Korean seaweed rice rolls filled with egg, carrot, cucumber, pickled radish and fish cake, sliced into bites.", "卵、にんじん、きゅうり、たくあん、練り物を巻いた韓国風のり巻きを、食べやすく切りました。", "계란, 당근, 오이, 단무지, 어묵을 넣어 돌돌 말아 한입 크기로 썬 김밥이에요.", "紫菜卷着鸡蛋、胡萝卜、黄瓜、黄萝卜和鱼饼，切成一口大小。", "ข้าวห่อสาหร่ายสไตล์เกาหลี ไส้ไข่ แครอท แตงกวา หัวไชเท้าเหลือง และลูกชิ้นปลา หั่นพอดีคำ"] },
+  49: { n: ["Jajangmyeon", "ジャージャー麺（チャジャンミョン）", "짜장면", "炸酱面", "จาจังมยอน"],
+       d: ["Noodles in a savory-sweet black bean sauce with pork, onion and zucchini.", "豚肉、玉ねぎ、ズッキーニを甘じょっぱい黒味噌ソース（チュンジャン）で和えた麺料理。", "돼지고기, 양파, 애호박을 넣은 달콤짭짤한 춘장 소스에 비벼 먹는 면 요리.", "面条拌上用猪肉、洋葱和西葫芦炒制的咸甜黑豆酱，酱香浓郁。", "เส้นราดซอสถั่วดำรสหวานเค็ม ใส่หมู หอมหัวใหญ่ และซูกินี"] },
+  50: { n: ["Sundubu jjigae", "スンドゥブチゲ", "순두부찌개", "嫩豆腐锅", "ซุนดูบูจิเก"],
+       d: ["Silky soft tofu stew simmered in a spicy broth, with an egg cracked in while it bubbles. Eat it with rice.", "とろとろの絹ごし豆腐を辛いスープで煮込み、ぐつぐつの熱々に卵を落として。ご飯と一緒に。", "몽글몽글한 순두부를 얼큰한 국물에 끓이고, 보글보글 끓을 때 달걀을 톡 깨 넣은 찌개. 밥과 함께 드세요.", "嫩滑的豆腐用香辣汤底煮得滚烫，起锅前打入鸡蛋，配米饭一起吃。", "เต้าหู้อ่อนนุ่มต้มในน้ำซุปเผ็ดร้อน ตอกไข่ใส่ตอนเดือด ทานกับข้าวสวย"] },
+  51: { n: ["Samgyetang", "サムゲタン", "삼계탕", "参鸡汤", "ซัมเกทัง"],
+       d: ["A young chicken stuffed with sticky rice and simmered with ginseng and jujube in a clear, nourishing broth.", "若鶏にもち米を詰め、高麗人参やなつめと一緒にじっくり煮込んだ、体にやさしい滋養スープ。", "어린 닭에 찹쌀을 채우고 인삼, 대추와 함께 푹 끓인 맑고 든든한 보양 국물.", "童子鸡塞入糯米，与人参、红枣一同慢炖，汤清味鲜，滋补暖身。", "ไก่อ่อนยัดข้าวเหนียว ตุ๋นกับโสมและพุทราแดง น้ำซุปใสหอมหวาน บำรุงร่างกาย"] },
+  52: { n: ["Naengmyeon", "冷麺（ネンミョン）", "냉면", "冷面", "เนงมยอน"],
+       d: ["Chewy Korean cold noodles in an icy, tangy broth with pear, cucumber and a boiled egg. Perfect on a hot day.", "コシのある冷麺を、キンキンに冷えた酸味のあるスープで。梨、きゅうり、ゆで卵をのせて。暑い日にぴったり。", "쫄깃한 면을 새콤하고 시원한 얼음 육수에 말아 배, 오이, 삶은 달걀을 올린 냉면. 더운 날에 제격이에요.", "劲道的冷面浸在冰凉微酸的汤里，配上梨、黄瓜和煮蛋，夏天来一碗最爽口。", "เส้นเนงมยอนเหนียวนุ่มในน้ำซุปเย็นเจี๊ยบรสเปรี้ยวอ่อน ใส่ลูกแพร์ แตงกวา และไข่ต้ม เหมาะกับวันร้อน"] },
+  53: { n: ["Mandu", "マンドゥ（韓国餃子）", "만두", "韩式饺子", "มันดู"],
+       d: ["Korean dumplings filled with meat and vegetables, steamed or pan-fried and served with a soy-vinegar dip.", "肉と野菜を包んだ韓国餃子。蒸しても焼いても。酢じょうゆでどうぞ。", "고기와 채소로 속을 채운 만두를 찌거나 노릇하게 구워 간장 초장에 찍어 먹어요.", "包着肉馅和蔬菜的韩式饺子，可蒸可煎，蘸酱油醋汁食用。", "เกี๊ยวเกาหลีไส้เนื้อและผัก นึ่งหรือทอดให้เหลือง จิ้มซอสซีอิ๊วน้ำส้มสายชู"] },
+  54: { n: ["Galbi", "カルビ", "갈비", "韩式烤排骨", "คัลบี"],
+       d: ["Tender short ribs marinated sweet and savory, grilled until fragrant, served with lettuce and ssamjang.", "甘辛いタレに漬け込んだやわらかいカルビを香ばしく焼き、サンチュとサムジャンで。", "달콤짭짤하게 재운 부드러운 갈비를 구워 상추와 쌈장에 싸 먹어요.", "甜咸入味的嫩排骨烤得香气四溢，配生菜和包饭酱一起吃。", "ซี่โครงหมักหวานเค็มนุ่ม ย่างหอมกรุ่น ทานกับผักกาดหอมและซัมจัง"] },
+  55: { n: ["Gyeran-jjim", "ケランチム", "계란찜", "韩式蒸蛋", "เคอรันจิม"],
+       d: ["Fluffy Korean steamed eggs, silky and puffed up in an earthenware pot, finished with scallion and sesame oil.", "土鍋でふっくら仕上げた韓国風茶碗蒸し。ねぎとごま油の香りで。", "뚝배기에서 폭신하게 부풀어 오른 부드러운 계란찜. 대파와 참기름 향이 고소해요.", "韩式蒸蛋在砂锅里蒸得蓬松滑嫩，葱花和香油提香。", "ไข่ตุ๋นสไตล์เกาหลี ฟูนุ่มเนียนในหม้อดิน หอมต้นหอมและน้ำมันงา"] },
+  56: { n: ["Budae jjigae", "プデチゲ", "부대찌개", "部队锅", "พูเดจิเก"],
+       d: ["Korean army stew: a spicy hotpot of sausage, ramen noodles, cheese, tofu and kimchi.", "ソーセージ、ラーメン、チーズ、豆腐、キムチを入れた辛口の韓国風部隊鍋。", "소시지, 라면, 치즈, 두부, 김치를 듬뿍 넣고 얼큰하게 끓인 부대찌개.", "香肠、拉面、芝士、豆腐和泡菜一起煮的香辣部队锅。", "หม้อไฟเกาหลีรสจัดจ้าน ใส่ไส้กรอก ราเมน ชีส เต้าหู้ และกิมจิ"] },
+  57: { n: ["Hotteok", "ホットク", "호떡", "韩式糖饼", "ฮอตต็อก"],
+       d: ["Korean sweet pancake filled with brown sugar, cinnamon and peanuts, crisp outside and gooey inside.", "黒糖、シナモン、ピーナッツ入りの韓国風甘いパンケーキ。外はカリッ、中はとろり。", "흑설탕, 계피, 땅콩 소를 넣어 겉은 바삭하고 속은 쫀득하게 구운 호떡.", "内馅是红糖、肉桂和花生的韩式糖饼，外酥内软，糖浆流心。", "แพนเค้กไส้น้ำตาลทรายแดง อบเชย และถั่วลิสง นอกกรอบในหนึบหนุบ"] },
+  58: { n: ["Ganjang gejang", "カンジャンケジャン", "간장게장", "酱油腌蟹", "คันจังเกจัง"],
+       d: ["Fresh raw crab marinated in soy sauce, sweet and silky, eaten with hot rice.", "新鮮なワタリガニを醤油ダレに漬けた一品。甘くとろける身を、温かいご飯と一緒に。", "신선한 꽃게를 간장에 숙성시켜 달큰하고 부드러운 살을 따끈한 밥과 함께 즐기는 간장게장.", "新鲜螃蟹用酱油腌渍，蟹肉鲜甜软嫩，配热米饭最下饭。", "ปูสดดองซีอิ๊วเกาหลี เนื้อปูหวานนุ่ม ทานกับข้าวสวยร้อน ๆ"] },
+  59: { n: ["Doenjang jjigae", "テンジャンチゲ", "된장찌개", "大酱汤", "เต็นจังจิเก"],
+       d: ["Hearty fermented soybean paste stew with tofu, vegetables and green chili.", "発酵大豆のテンジャンでコク深く煮込んだ、豆腐と野菜、青唐辛子入りのスープ。", "구수한 된장 국물에 두부, 채소, 청양고추를 넣고 끓인 든든한 된장찌개.", "用发酵大酱熬成浓郁汤底，加入豆腐、蔬菜和青辣椒，暖胃又下饭。", "ซุปเต้าเจี้ยวหมักเกาหลีรสเข้มข้น ใส่เต้าหู้ ผัก และพริกเขียว"] },
+  60: { n: ["Pajeon", "パジョン", "파전", "韩式葱饼", "พาจอน"],
+       d: ["Crispy Korean scallion pancake, savory and golden, served with a soy-vinegar dip.", "ねぎたっぷりの韓国風チヂミ。外はカリッと香ばしく、酢じょうゆで。", "대파를 듬뿍 넣어 가장자리가 바삭하게 부친 파전. 간장 초장에 찍어 먹어요.", "葱香浓郁的韩式葱饼，边缘煎得酥脆，蘸酱油醋汁。", "แพนเค้กต้นหอมสไตล์เกาหลี ขอบกรอบหอมมัน จิ้มซอสซีอิ๊วน้ำส้มสายชู"] }
 });
 Object.assign(OPT_TR, {
   "Chanh": ["Lime", "ライム", "라임", "青柠", "มะนาว"],
@@ -1596,7 +1680,27 @@ Object.assign(OPT_TR, {
   "Salad bắp cải": ["Cabbage slaw", "キャベツサラダ", "양배추 샐러드", "卷心菜沙拉", "สลัดกะหล่ำปลี"],
   "Sốt mayonnaise": ["Mayonnaise", "マヨネーズ", "마요네즈", "蛋黄酱", "มายองเนส"],
   "Củ cải vàng muối Danmuji": ["Danmuji yellow pickled radish", "タクアン（ダンムジ）", "단무지", "黄萝卜", "หัวไชเท้าเหลืองดองดันมูจิ"],
-  "Canh chả cá": ["Fish cake soup", "オムクのスープ", "어묵국", "鱼饼汤", "ซุปลูกชิ้นปลา"]
+  "Canh chả cá": ["Fish cake soup", "オムクのスープ", "어묵국", "鱼饼汤", "ซุปลูกชิ้นปลา"],
+  "Sốt đậu đen Chunjang": ["Chunjang black bean sauce", "チュンジャン（黒味噌）", "춘장", "春酱（黑豆酱）", "ซอสถั่วดำชุนจัง"],
+  "Giấm": ["Vinegar", "酢", "식초", "醋", "น้ำส้มสายชู"],
+  "Củ cải vàng muối": ["Yellow pickled radish", "たくあん", "단무지", "黄萝卜", "หัวไชเท้าเหลืองดอง"],
+  "Mandu": ["Mandu dumplings", "マンドゥ（餃子）", "만두", "韩式饺子", "เกี๊ยวมันดู"],
+  "Nhân sâm": ["Ginseng", "高麗人参", "인삼", "人参", "โสม"],
+  "Mù tạt Hàn Quốc": ["Korean mustard", "韓国マスタード", "겨자", "韩式芥末", "มัสตาร์ดเกาหลี"],
+  "Lê Hàn Quốc": ["Korean pear", "韓国梨", "배", "韩国梨", "ลูกแพร์เกาหลี"],
+  "Dưa chuột": ["Cucumber", "きゅうり", "오이", "黄瓜", "แตงกวา"],
+  "Kimchi củ cải": ["Radish kimchi", "大根キムチ（カクテキ）", "깍두기", "萝卜泡菜", "กิมจิหัวไชเท้า"],
+  "Nước mắm cá cơm": ["Anchovy fish sauce", "カタクチイワシの魚醤", "멸치액젓", "鳀鱼鱼露", "น้ำปลาปลากะตัก"],
+  "Đường nâu": ["Brown sugar", "黒糖", "흑설탕", "红糖", "น้ำตาลทรายแดง"],
+  "Bột quế": ["Cinnamon powder", "シナモンパウダー", "계피가루", "肉桂粉", "ผงอบเชย"],
+  "Kem vani": ["Vanilla ice cream", "バニラアイス", "바닐라 아이스크림", "香草冰淇淋", "ไอศกรีมวานิลลา"],
+  "Sữa tươi": ["Fresh milk", "牛乳", "우유", "鲜牛奶", "นมสด"],
+  "Trà xanh": ["Green tea", "緑茶", "녹차", "绿茶", "ชาเขียว"],
+  "Gừng": ["Ginger", "しょうが", "생강", "姜", "ขิง"],
+  "Trứng cá": ["Fish roe", "魚卵", "생선알", "鱼子", "ไข่ปลา"],
+  "Tương đậu nành Doenjang": ["Doenjang soybean paste", "テンジャン（韓国味噌）", "된장", "韩式大酱", "เต้าเจี้ยวหมักเกาหลี"],
+  "Bột ớt": ["Chili powder", "唐辛子粉", "고춧가루", "辣椒粉", "ผงพริก"],
+  "Trứng cuộn": ["Rolled omelet", "卵焼き", "계란말이", "蛋卷", "ไข่ม้วน"]
 });
 
 /* ---------- Từ điển: thanh điều hướng, Tìm kiếm, Tài khoản ---------- */
@@ -1619,9 +1723,6 @@ Object.assign(TR, {
 /* ---------- Từ điển: Shipper emoji, quốc kỳ, cấp độ, chuỗi ngày, nhiệm vụ, sao lưu ---------- */
 Object.assign(TR, {
   /* Tài khoản & dữ liệu */
-  "Dữ liệu": ["Data", "データ", "데이터", "数据", "ข้อมูล"],
-  "Xóa dữ liệu": ["Delete data", "データを削除", "데이터 삭제", "删除数据", "ลบข้อมูล"],
-  "Xóa toàn bộ dữ liệu?": ["Delete all data?", "すべてのデータを削除しますか？", "모든 데이터를 삭제할까요?", "删除全部数据？", "ลบข้อมูลทั้งหมดใช่ไหม?"],
 
   /* Sao lưu tự động */
 
@@ -1775,7 +1876,6 @@ Object.assign(TR, {
   "Giao diện & thông báo": ["Appearance & notifications", "外観と通知", "화면 및 알림", "外观和通知", "หน้าตาและการแจ้งเตือน"],
   "Cá nhân": ["Me", "マイページ", "내 정보", "我的", "ของฉัน"],
   "Thành tích & bộ sưu tập": ["Achievements & collections", "実績とコレクション", "업적 및 컬렉션", "成就与收藏", "ความสำเร็จและคอลเลกชัน"],
-  "Dữ liệu được tự động lưu trên máy này. Xóa dữ liệu cần xác nhận và không thể hoàn tác.": ["Your data is saved automatically on this device. Deleting it needs confirmation and can't be undone.", "データはこの端末に自動保存されます。削除には確認が必要で、元に戻せません。", "데이터는 이 기기에 자동 저장돼요. 삭제하려면 확인이 필요하며 되돌릴 수 없어요.", "数据会自动保存在此设备上。删除需要确认,且无法撤销。", "ข้อมูลถูกบันทึกอัตโนมัติในเครื่องนี้ การลบต้องยืนยันและย้อนกลับไม่ได้"],
   "Mở khóa nhờ món {d}": ["Unlocked by {d}", "{d}で解放", "{d} 주문으로 잠금 해제", "通过{d}解锁", "ปลดล็อกจาก {d}"],
   "Đặt món {c} để mở khóa": ["Order a {c} dish to unlock", "{c}の料理を注文して解放", "{c} 요리를 주문해 잠금 해제", "点一道{c}菜即可解锁", "สั่งอาหาร{c}เพื่อปลดล็อก"],
   "Chưa có món – đang cập nhật": ["No dishes yet – coming soon", "料理はまだありません – 準備中", "아직 요리가 없어요 – 업데이트 중", "暂无菜品 – 更新中", "ยังไม่มีเมนู – กำลังอัปเดต"],
@@ -1783,8 +1883,6 @@ Object.assign(TR, {
   "Món ăn các nước khác đang cập nhật – quay lại sau nhé!": ["Dishes from other countries are coming soon – check back later!", "他の国の料理は準備中です。また見に来てね!", "다른 나라 요리는 준비 중이에요 – 나중에 다시 와 주세요!", "其他国家的菜品正在更新 – 稍后再来看看吧!", "อาหารประเทศอื่นกำลังอัปเดต – แวะมาใหม่นะ!"],
   "Đặt món của một nước và nhận hàng thành công để mở khóa quốc kỳ nước đó.": ["Order a country's dish and get it delivered to unlock that country's flag.", "国の料理を注文して配達が完了すると、その国の国旗が解放されます。", "한 나라의 요리를 주문해 배달이 완료되면 그 나라 국기가 열려요.", "点一道某国的菜并成功送达,即可解锁该国国旗。", "สั่งอาหารของประเทศใดและได้รับสำเร็จ เพื่อปลดล็อกธงชาติประเทศนั้น"],
   "Xem món {c}": ["See {c} dishes", "{c}の料理を見る", "{c} 요리 보기", "查看{c}菜", "ดูอาหาร{c}"],
-  "Giỏ hàng, đơn hàng, Shipper, quốc kỳ, cấp độ, Xu và chuỗi ngày trên máy này sẽ bị xóa vĩnh viễn.": ["Your cart, orders, Shippers, flags, level, Coins and streaks on this device will be permanently deleted.", "この端末のカート、注文、Shipper、国旗、レベル、コイン、連続記録が完全に削除されます。", "이 기기의 장바구니, 주문, Shipper, 국기, 레벨, 코인, 연속 기록이 영구 삭제돼요.", "此设备上的购物车、订单、Shipper、国旗、等级、金币和连续记录将被永久删除。", "ตะกร้า คำสั่งซื้อ Shipper ธงชาติ เลเวล เหรียญ และสถิติต่อเนื่องในเครื่องนี้จะถูกลบถาวร"],
-  "Đã xóa toàn bộ dữ liệu": ["All data deleted", "すべてのデータを削除しました", "모든 데이터가 삭제되었어요", "已删除全部数据", "ลบข้อมูลทั้งหมดแล้ว"],
 });
 
 /* ---------- Từ điển: cài ứng dụng web & trang tài liệu ---------- */
@@ -2209,11 +2307,11 @@ function vHome() {
       ${floaties}
       <div class="hero-txt">
         <h1 class="hero-title">${BRAND} | ${t('Đặt Đồ Ăn Ảo – Chỉ Vui, Không Lo Gì Cả')}</h1>
+        <p class="hero-desc">${t(HERO_DESC)}</p>
         <div class="visits" role="status" aria-label="${esc(t('Lượt truy cập'))}">
           <span class="v-eye" aria-hidden="true">${ic('eye')}</span>
           <div class="v-num" id="vNum">${S.lastCount == null ? '—' : numFmt(S.lastCount)}</div>
         </div>
-        <p class="hero-desc">${t(HERO_DESC)}</p>
       </div>
     </section>
 
@@ -2412,10 +2510,6 @@ function vAccount() {
     <div class="sec-h" style="margin-top:22px"><h2>${t('Cài đặt & tiện ích')}</h2></div>
     ${toolsHtml()}
     ${supportHtml()}
-    <section class="danger stg"><h2 class="gx-h">🗑️ ${t('Dữ liệu')}</h2>
-      <p class="muted">${t('Dữ liệu được tự động lưu trên máy này. Xóa dữ liệu cần xác nhận và không thể hoàn tác.')}</p>
-      <button class="btn btn-ghost danger-b" data-act="wipe">${ic('trash')} ${t('Xóa dữ liệu')}</button>
-    </section>
   </div>
   ${footer()}`;
 }
@@ -4260,29 +4354,6 @@ function vMissions() {
   </div>${footer()}`;
 }
 
-/* ---- Xóa dữ liệu (cần xác nhận) ---- */
-function askWipe() {
-  alertBox(t('Xóa toàn bộ dữ liệu?'),
-    esc(t('Giỏ hàng, đơn hàng, Shipper, quốc kỳ, cấp độ, Xu và chuỗi ngày trên máy này sẽ bị xóa vĩnh viễn.')),
-    `<button class="btn btn-soft" data-act="close-modal">${t('Hủy')}</button><button class="btn btn-red" data-act="wipe-yes">${ic('trash')} ${t('Xóa dữ liệu')}</button>`);
-}
-function doWipe() {
-  closeModal(true);
-  const keep = { vid: S.vid, visitDone: S.visitDone, lastCount: S.lastCount };
-  try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '.bak'); } catch (e) { /* bỏ qua */ }
-  S = Object.assign(clone(DEF), keep);
-  S.g = newG();
-  CEL.length = 0; celOn = false; UI.q = ''; gDay = '';
-  save();
-  try { writeData('__orders.json', []); writeData('__generic.json', null); } catch (e) { /* bỏ qua */ }
-  syncSwData();
-  navKey = '';
-  gDaily();
-  goHome();
-  updateBadges();
-  setTimeout(() => toast(t('Đã xóa toàn bộ dữ liệu')), 300);
-}
-
 /* Tìm kiếm trong bộ sưu tập: lọc ngay khi gõ, giữ con trỏ trong ô */
 document.addEventListener('input', (e) => {
   if (e.target.id === 'shpQ') { UI.shpQ = e.target.value; const g = $('#shpGrid'); if (g) g.innerHTML = shpGridHtml(); }
@@ -4509,21 +4580,6 @@ const DOCS = {
             '你的所有操作都会自动保存在本设备上，无需账号或登录。',
             'ทุกอย่างที่คุณทำจะถูกบันทึกอัตโนมัติบนเครื่องนี้ ไม่ต้องมีบัญชีหรือเข้าสู่ระบบ']
         ] },
-      { e: '🗑️', h: ['Xóa dữ liệu', 'Deleting your data', 'データの削除', '데이터 삭제', '删除数据', 'การลบข้อมูล'],
-        li: [
-          ['Vào {L:Cá nhân} → {L:Dữ liệu} → {L:Xóa dữ liệu} để xóa toàn bộ giỏ hàng, đơn hàng và tiến trình trò chơi trên máy này.',
-            'Go to {L:Cá nhân} → {L:Dữ liệu} → {L:Xóa dữ liệu} to erase your cart, orders and game progress on this device.',
-            '{L:Cá nhân} → {L:Dữ liệu} → {L:Xóa dữ liệu}で、この端末のカート・注文・ゲームの進行状況をすべて削除できます。',
-            '{L:Cá nhân} → {L:Dữ liệu} → {L:Xóa dữ liệu}에서 이 기기의 장바구니, 주문, 게임 진행 상황을 모두 지울 수 있어요.',
-            '前往{L:Cá nhân} → {L:Dữ liệu} → {L:Xóa dữ liệu}，即可清除本设备上的购物车、订单和游戏进度。',
-            'ไปที่{L:Cá nhân} → {L:Dữ liệu} → {L:Xóa dữ liệu} เพื่อลบตะกร้า คำสั่งซื้อ และความคืบหน้าในเกมทั้งหมดบนเครื่องนี้'],
-          ['Việc xóa cần xác nhận và không thể hoàn tác.',
-            'Deleting requires confirmation and cannot be undone.',
-            '削除には確認が必要で、元に戻すことはできません。',
-            '삭제하려면 확인이 필요하며 되돌릴 수 없어요.',
-            '删除前需要确认，且无法撤销。',
-            'การลบต้องยืนยันก่อนและไม่สามารถย้อนกลับได้']
-        ] },
       { e: '❓', h: ['Câu hỏi thường gặp', 'Frequently asked questions', 'よくある質問', '자주 묻는 질문', '常见问题', 'คำถามที่พบบ่อย'],
         qa: [
           [['Đồ ăn có được giao thật không?', 'Is the food really delivered?', '本当に料理が届きますか？', '음식이 진짜 배달되나요?', '真的会送餐吗？', 'อาหารจะถูกส่งจริงไหม?'],
@@ -4688,18 +4744,18 @@ const DOCS = {
         ] },
       { e: '🛡️', h: ['Quyền kiểm soát của bạn', 'Your choices and controls', 'あなたが管理できること', '여러분이 할 수 있는 것', '你的选择与控制', 'สิทธิ์และการควบคุมของคุณ'],
         li: [
-          ['Xem và xóa: mọi dữ liệu đều hiển thị ngay trong trang; vào {L:Cá nhân} → {L:Xóa dữ liệu} để xóa toàn bộ trên máy này.',
-            'View and delete: all your data is visible right in the app; go to {L:Cá nhân} → {L:Xóa dữ liệu} to erase everything on this device.',
-            '確認と削除：データはすべてアプリ内で確認できます。{L:Cá nhân} → {L:Xóa dữ liệu}で、この端末のデータをすべて削除できます。',
-            '확인과 삭제: 모든 데이터는 앱 안에서 바로 볼 수 있고, {L:Cá nhân} → {L:Xóa dữ liệu}에서 이 기기의 데이터를 모두 지울 수 있어요.',
-            '查看与删除：所有数据都能在应用内直接看到；前往{L:Cá nhân} → {L:Xóa dữ liệu}即可清除本设备上的全部数据。',
-            'ดูและลบ: ข้อมูลทั้งหมดแสดงอยู่ในแอป ไปที่{L:Cá nhân} → {L:Xóa dữ liệu}เพื่อลบทุกอย่างบนเครื่องนี้'],
-          ['Bạn cũng có thể xóa dữ liệu trang web trong cài đặt trình duyệt, hoặc gỡ ứng dụng đã cài.',
-            'You can also clear this site\'s data in your browser settings, or uninstall the installed app.',
-            'ブラウザの設定からサイトデータを消去したり、インストールしたアプリを削除したりすることもできます。',
-            '브라우저 설정에서 사이트 데이터를 지우거나 설치한 앱을 삭제할 수도 있어요.',
-            '你也可以在浏览器设置中清除本网站数据，或卸载已安装的应用。',
-            'คุณยังล้างข้อมูลของเว็บนี้ในการตั้งค่าเบราว์เซอร์ หรือถอนการติดตั้งแอปได้'],
+          ['Xem dữ liệu: mọi dữ liệu đều hiển thị ngay trong trang, không cần tài khoản.',
+            'View your data: everything is shown right in the app, no account needed.',
+            'データの確認：データはすべてアプリ内で確認でき、アカウントは不要です。',
+            '데이터 확인: 모든 데이터는 앱 안에서 바로 볼 수 있고, 계정이 필요 없어요.',
+            '查看数据：所有数据都能在应用内直接看到，无需账号。',
+            'ดูข้อมูล: ข้อมูลทั้งหมดแสดงอยู่ในแอป ไม่ต้องมีบัญชี'],
+          ['Xóa dữ liệu: bạn có thể xóa dữ liệu trang web trong cài đặt trình duyệt, hoặc gỡ ứng dụng đã cài.',
+            'Deleting your data: clear this site\'s data in your browser settings, or uninstall the installed app.',
+            'データの削除：ブラウザの設定からサイトデータを消去するか、インストールしたアプリを削除してください。',
+            '데이터 삭제: 브라우저 설정에서 사이트 데이터를 지우거나 설치한 앱을 삭제하세요.',
+            '删除数据：请在浏览器设置中清除本网站数据，或卸载已安装的应用。',
+            'ลบข้อมูล: ล้างข้อมูลของเว็บนี้ในการตั้งค่าเบราว์เซอร์ หรือถอนการติดตั้งแอปที่ติดตั้งไว้'],
           ['Tắt quyền thông báo thì trang ngừng gửi địa chỉ nhận thông báo khi đặt đơn.',
             'If notification permission is off, the site stops sending a push address when you order.',
             '通知の許可をオフにすると、注文時に通知用アドレスは送信されません。',
@@ -5332,8 +5388,6 @@ const ACT = {
   'st-tab': (v) => { UI.stTab = v === 'o' ? 'o' : 'l'; UI.stMon = 0; render(true); },
   'st-mon': (v) => { UI.stMon = Math.min(0, UI.stMon + (Number(v) || 0)); render(true); },
   'mis-claim': (v) => claimMission(v),
-  wipe: () => askWipe(),
-  'wipe-yes': () => doWipe(),
   co: (v) => pickCo(v),
   lc: () => openLc(),
   nav: (v) => {
